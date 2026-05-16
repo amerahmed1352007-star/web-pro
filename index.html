@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIGHTER SUPPLEMENTS STORE</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+    background:black;
+}
+
+/* ================= HOME PAGE ================= */
+
+#homePage{
+    background-image:url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    padding:40px;
+}
+
+h1{
+    text-align:center;
+    color:#ffffff;
+    font-size:65px;
+    margin-bottom:40px;
+    text-shadow:0 0 10px rgba(0,0,0,1),0 0 20px rgba(0,0,0,0.9);
+}
+
+.motivation{
+    text-align:center;
+    color:#d9d9d9;
+    font-size:24px;
+    margin-bottom:80px;
+    letter-spacing:2px;
+    text-shadow:0 0 10px rgba(0,0,0,1),0 0 20px rgba(0,0,0,0.9);
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.product{
+    text-align:center;
+}
+
+.product img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.product img:hover{
+    transform:scale(1.07);
+    box-shadow:0 0 25px white;
+}
+
+.product p{
+    color:#ffffff;
+    font-size:28px;
+    margin-top:15px;
+    font-weight:bold;
+    text-shadow:0 0 10px rgba(0,0,0,1),0 0 20px rgba(0,0,0,0.9);
+}
+
+/* SOCIALS */
+.socials{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:60px;
+}
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+    padding:10px 25px;
+    border:2px solid white;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    background:white;
+    color:black;
+}
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+    padding:10px 25px;
+    border:2px solid white;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    background:white;
+    color:black;
+}
+
+/* ================= CREATINE PAGE ================= */
+
+#creatinePage{
+    display:none;
+    background:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://www.ascentprotein.com/cdn/shop/files/ASCN0123_Creatine_100_Amazon_Carousel_05.png?v=1754508597&width=640");
+    background-size:contain;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    padding:40px;
+}
+
+.creatineContainer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+    flex-wrap:wrap;
+    min-height:100vh;
+}
+
+.creatineItem{
+    text-align:center;
+}
+
+.creatineItem img{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.creatineItem img:hover{
+    transform:scale(1.07);
+    box-shadow:0 0 25px white;
+}
+
+.creatineItem p{
+    color:#ffffff;
+    font-size:32px;
+    margin-top:20px;
+    font-weight:bold;
+}
+
+/* ================= MONOHYDRATE PAGE ================= */
+
+#monoPage{
+    display:none;
+    background:linear-gradient(rgba(0,0,0,0.60), rgba(0,0,0,0.60)),
+    url("https://www.nutrifactor.com.pk/cdn/shop/files/CreatineProductCard6.jpg?v=1778658652");
+    background-size:cover;
+    background-position:center;
+    min-height:100vh;
+    padding:40px;
+}
+
+.monoTitle{
+    text-align:center;
+    color:white;
+    font-size:60px;
+    margin-bottom:50px;
+}
+
+.monoProducts{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.monoItem{
+    text-align:center;
+    color:white;
+}
+
+.monoItem img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    transition:0.3s;
+}
+
+.monoItem img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px white;
+}
+
+.monoItem .name{
+    font-size:22px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.monoItem .price,
+.monoItem .qty{
+    font-size:18px;
+    margin-top:5px;
+    color:#ddd;
+}
+
+.backBtn{
+    background:white;
+    color:black;
+    border:none;
+    padding:12px 30px;
+    border-radius:12px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-bottom:30px;
+}
+
+.backBtn:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="homePage">
+
+    <h1>FIGHTER SUPPLEMENTS STORE</h1>
+
+    <p class="motivation">BUILD YOUR BODY • PUSH YOUR LIMITS • NEVER GIVE UP</p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://www.ascentprotein.com/cdn/shop/files/ASCN0123_Creatine_100_Amazon_Carousel_05.png?v=1754508597&width=640"
+            onclick="openCreatinePage()">
+            <p>Creatine</p>
+        </div>
+
+        <div class="product">
+            <img src="https://gorillamind.com/cdn/shop/files/ProteinPowder_Thumbnail_Chocolate_How-To-Use.jpg?v=1754507356&width=1445">
+            <p>Protein</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i0.wp.com/novogenpharma.com.eg/wp-content/uploads/2025/10/beb5d005-d018-42f6-bbcc-ead5ea89b227.jpg?fit=2048%2C2560&ssl=1">
+            <p>Mass Gainer</p>
+        </div>
+
+        <div class="product">
+            <img src="https://musashi.com/cdn/shop/files/musashi-pre-workout-225g-supplements-1184228203.jpg?v=1755061087&width=1000">
+            <p>Pre-Workout</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+     
+    <div class="socials">
+        <a href="http://wa.me/201277842722" target="_blank">WhatsApp</a>
+        <a href="https://www.facebook.com/share/16yLY1Dzpq/?mibextid=wwXIfr" target="_blank">Facebook</a>
+    </div>
+
+</div>
+
+<!-- CREATINE -->
+<div id="creatinePage">
+
+    <button class="backBtn" onclick="backHome()">Back</button>
+
+    <div class="creatineContainer">
+
+        <div class="creatineItem">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrYr19MeWFzzLtC0rePyeDXnzR2G3Fff8sg&s"
+            onclick="openMonoPage()">
+            <p>Monohydrate</p>
+        </div>
+
+        <div class="creatineItem">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToSYsIgFmI31nOqEoTiXJkYFPEKGMU63jtsA&s">
+            <p>HCL</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MONO -->
+<div id="monoPage">
+
+    <button class="backBtn" onclick="backCreatine()">Back</button>
+
+    <h1 class="monoTitle">MONOHYDRATE PRODUCTS</h1>
+
+    <div class="monoProducts">
+
+        <div class="monoItem">
+            <img src="data:image/jpeg;base64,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">
+            <p class="name">Platinum</p>
+            <p class="price">Price: 2100</p>
+            <p class="qty">Qty: 15</p>
+        </div>
+
+        <div class="monoItem">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNRb7PNTlKiAuXTK0aiSpJbYrgtaEzk9NSrw&s">
+            <p class="name">Shark</p>
+            <p class="price">Price: 1200</p>
+            <p class="qty">Qty: 13</p>
+        </div>
+
+        <div class="monoItem">
+            <img src="https://api.cezma.cloud/storage/thumbnails/products/web/17702492081000000710.jpg">
+            <p class="name">Crea Power</p>
+            <p class="price">Price: 850</p>
+            <p class="qty">Qty: 10</p>
+        </div>
+
+        <div class="monoItem">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRebZvOxHjmSc3FUSmN6qGRt1bu0Rib1uR8jg&s">
+            <p class="name">Drive</p>
+            <p class="price">Price: 1150</p>
+            <p class="qty">Qty: 12</p>
+        </div>
+
+        <div class="monoItem">
+            <img src="https://ifit-eg.com/wp-content/uploads/2024/05/Big-Ramy-Labs-Red-Rex-Creatine-Hcl-120Servings-back-1.webp">
+            <p class="name">Red Rex</p>
+            <p class="price">Price: 550</p>
+            <p class="qty">Qty: 20</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function openCreatinePage(){
+    document.getElementById("homePage").style.display="none";
+    document.getElementById("creatinePage").style.display="block";
+}
+
+function openMonoPage(){
+    document.getElementById("creatinePage").style.display="none";
+    document.getElementById("monoPage").style.display="block";
+}
+
+function backHome(){
+    document.getElementById("creatinePage").style.display="none";
+    document.getElementById("homePage").style.display="block";
+}
+
+function backCreatine(){
+    document.getElementById("monoPage").style.display="none";
+    document.getElementById("creatinePage").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
